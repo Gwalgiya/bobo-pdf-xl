@@ -4,6 +4,10 @@
 
 [阅读完整工作流](WORKFLOW.md)
 
+| 中文海报 | English poster |
+|:---:|:---:|
+| [![bobo-pdf-XL 中文海报，展示从研究报告到可溯源知识库的处理流程](docs/posters/bobo-pdf-xl-zh.webp)](docs/posters/bobo-pdf-xl-zh.webp?raw=true) | [![bobo-pdf-XL English poster showing how research PDFs become a traceable wiki](docs/posters/bobo-pdf-xl-en.webp)](docs/posters/bobo-pdf-xl-en.webp?raw=true) |
+
 ## 当前可运行的内容
 
 | 入口 | 用途 |
